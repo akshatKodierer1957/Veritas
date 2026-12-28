@@ -1,0 +1,4238 @@
+{
+ "id": "dddddddddddddddddddddddddddddddd",
+ "created_at": "2026-11-11T20:32:10.901028+00:00",
+ "input_url": "https://github.com/demo-user/inventory-service",
+ "target": {
+  "full_name": "demo-user/inventory-service",
+  "html_url": "https://github.com/demo-user/inventory-service",
+  "description": "Inventory and order management service",
+  "language": "Python",
+  "created_at": "2024-03-02T09:00:00Z",
+  "pushed_at": "2025-10-14T17:30:00Z",
+  "fork": false,
+  "stargazers_count": 18,
+  "forks_count": 2,
+  "files_analysed": 8
+ },
+ "provenance": {
+  "target": {
+   "commits": [
+    {
+     "sha": "06e7a7d4009d3dc652ccb75b281f6a81e061e457",
+     "commit": {
+      "message": "Tests #10",
+      "author": {
+       "name": "Alex",
+       "date": "2025-08-21T10:00:00Z"
+      }
+     }
+    },
+    {
+     "sha": "89dd023a35adda43edb1e133a64c366e0a122785",
+     "commit": {
+      "message": "Update docs #9",
+      "author": {
+       "name": "Priya",
+       "date": "2025-06-28T10:00:00Z"
+      }
+     }
+    },
+    {
+     "sha": "93f786bcbb885bd92134b414f7c4f6fdd4c5c904",
+     "commit": {
+      "message": "Refactor #8",
+      "author": {
+       "name": "Sam",
+       "date": "2025-05-05T10:00:00Z"
+      }
+     }
+    },
+    {
+     "sha": "3efccefef5a2eddbb480bc3327017a585e6eeadf",
+     "commit": {
+      "message": "Fix bug #7",
+      "author": {
+       "name": "Alex",
+       "date": "2025-03-13T10:00:00Z"
+      }
+     }
+    },
+    {
+     "sha": "f340fb8d34091d943b142fb3bf867c186561fe4f",
+     "commit": {
+      "message": "Add feature #6",
+      "author": {
+       "name": "Priya",
+       "date": "2025-01-18T10:00:00Z"
+      }
+     }
+    },
+    {
+     "sha": "98a6791019534844af215ecaad9d117d7c11b3fb",
+     "commit": {
+      "message": "Tests #5",
+      "author": {
+       "name": "Sam",
+       "date": "2024-11-25T10:00:00Z"
+      }
+     }
+    },
+    {
+     "sha": "29484b8c9a59d019498ceff3cb64a03e65c36fbb",
+     "commit": {
+      "message": "Update docs #4",
+      "author": {
+       "name": "Alex",
+       "date": "2024-10-02T10:00:00Z"
+      }
+     }
+    },
+    {
+     "sha": "5c0e7df8aee46bccb35a057ff9e965cd59d03359",
+     "commit": {
+      "message": "Refactor #3",
+      "author": {
+       "name": "Priya",
+       "date": "2024-08-10T10:00:00Z"
+      }
+     }
+    },
+    {
+     "sha": "5f855c3b4c5bb110d65ad40fab3ec30e9fc59b9f",
+     "commit": {
+      "message": "Fix bug #2",
+      "author": {
+       "name": "Sam",
+       "date": "2024-06-17T10:00:00Z"
+      }
+     }
+    },
+    {
+     "sha": "e03887a88120ceb652a5abc15c3173e6411e75e7",
+     "commit": {
+      "message": "Add feature #1",
+      "author": {
+       "name": "Alex",
+       "date": "2024-04-24T10:00:00Z"
+      }
+     }
+    }
+   ],
+   "pull_requests": [
+    {
+     "number": 0
+    },
+    {
+     "number": 1
+    },
+    {
+     "number": 2
+    },
+    {
+     "number": 3
+    }
+   ],
+   "contributors": [
+    {
+     "login": "alex"
+    },
+    {
+     "login": "sam"
+    },
+    {
+     "login": "priya"
+    }
+   ],
+   "forks": [
+    {
+     "id": 0
+    },
+    {
+     "id": 1
+    },
+    {
+     "id": 2
+    }
+   ],
+   "branches": [
+    {
+     "name": "main"
+    }
+   ],
+   "tags": [
+    {
+     "name": "v1.0"
+    }
+   ]
+  },
+  "candidates": [
+   {
+    "repository": "acme-demo/stock-keeper",
+    "created_at": "2023-06-14T09:00:00Z",
+    "pushed_at": "2025-08-02T17:30:00Z",
+    "is_fork": false,
+    "parent": null,
+    "commits": [
+     {
+      "sha": "0f91066c549380c0d08f6b6a0fe91868d2fc5929",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-05-23T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "dfa2fe0ac5fd32e48f3741eb24aac7522620c1b7",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-03-13T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "bf7406d2afb66457b04c39956207432e9fc052da",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2025-01-01T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "5ca6e056d5e6b02e6c9be7843442b6ebedfb7266",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2024-10-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "0fce5762ce36ff532be0f35b2b6fd62032fb9d0e",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-08-12T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "0caf37d2dfff7960b20dee1de74ad59d7bfd44e3",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-06-02T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "318e72cc018108b88a934e6dd8ddee9e0e4b61f0",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-03-23T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "e07ea5e259fc8e4c9d970b738477507a67a42c31",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-01-12T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "651c19236077705487748bba522e1b75ac2cc357",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2023-11-02T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "be0d4301485cfce5cdc5b53a08d5b5f93ae047ad",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2023-08-23T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   {
+    "repository": "northwind-labs/inventory-lite",
+    "created_at": "2025-01-20T09:00:00Z",
+    "pushed_at": "2025-09-30T17:30:00Z",
+    "is_fork": false,
+    "parent": null,
+    "commits": [
+     {
+      "sha": "135994948c045d58c4ee679900493d09c396fd29",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-09-07T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "63c5fa9d36b0c8d34c65d41df374ce48f82894b0",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-08-15T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "23b5c90e504c079b8080313e1e44c7cb352043e6",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2025-07-23T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "f9fe1c949ec7ff8d023f2b2e847b2f6722700a44",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2025-06-30T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "69f58f2a261335e9a554be6dcc114c214d04387a",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2025-06-07T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "94b75b2fc526781ec8519a561528661cb4ba3cd6",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2025-05-15T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "f9869640af71fed4fda80b550f9e582f23327085",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2025-04-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "c7698318d15afd4f01debc1fe8d328da5bde0d05",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2025-03-30T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "1e67da70fc4e10ef4c9031b99a87ec4bcc55a5ee",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2025-03-07T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "42fb063ea5d8b090bf414a659e6396fe28a6407e",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2025-02-12T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   {
+    "repository": "dev-sam/shop-backend",
+    "created_at": "2024-08-03T09:00:00Z",
+    "pushed_at": "2025-06-11T17:30:00Z",
+    "is_fork": true,
+    "parent": "shopkit/shop-backend",
+    "commits": [
+     {
+      "sha": "caba61e70086ff3d88e8df6b00b6d0dd7a4869ee",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-05-13T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "462e9028f215b3b65a20c8020c557b1b60faeb04",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-04-15T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "edd74efd4cc8c08e6e40aa1a79feb783dfb51a92",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2025-03-17T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "be2da8ef66921e91ff8108e4f20ed84c6cb51fdc",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2025-02-17T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "96888813b507a515274043a4e355f62cc77ab711",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2025-01-20T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "5bb618a1b1a6bddc806dd6f205140d9533b96ca5",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-12-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "da074aac2defb3c24173be74eacdb7784d07a2dc",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-11-24T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "8453c8cb50d8c2265fde35b8df6cb14857cbff6c",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-10-27T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "679bd0b75ee76d60c239efe33602c96c0aa2bc14",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2024-09-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "a636eec20b496a1aa019c902725713af58ff4192",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2024-08-31T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   {
+    "repository": "zed-labs/chess-engine",
+    "created_at": "2024-01-18T09:00:00Z",
+    "pushed_at": "2025-03-03T17:30:00Z",
+    "is_fork": false,
+    "parent": null,
+    "commits": [
+     {
+      "sha": "f29d19345bff180cb8ecd27e184bb29964dfb2d1",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-01-24T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "50e16f1424cb6e517b92fd7fbaea695b8a7b8353",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2024-12-18T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "2e175461f0f710ef289811427a45e184fc9b6ac2",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2024-11-11T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "098f0becff641cf612e4d070571872eda65d2a3a",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2024-10-04T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "50485eb9abb05e7cdaf48b5def20db1f1fd73d1b",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-08-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "a7d39b1339460f762df12e4aed9848f95bf3b7ed",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-07-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "9b75d55a53c9711fae13f24f497e63f56ef516ae",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-06-15T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d4e3cc2f5e4d7f7fff02d20b26a926c2ce0f439f",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-05-08T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "53e1d85b28231af321bdbd766fdc1760511f8781",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2024-04-01T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "60cf90a71e7e58b7ffd216d48c4d307e678a16c7",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2024-02-24T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   {
+    "repository": "kai-dev/todo-cli",
+    "created_at": "2022-02-10T09:00:00Z",
+    "pushed_at": "2024-05-01T17:30:00Z",
+    "is_fork": false,
+    "parent": null,
+    "commits": [
+     {
+      "sha": "eeb5890279f6189e3752889f6f90d1a6b6794f1a",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2024-02-17T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "530aef87388032a2fe4a31845938b496b278eec1",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2023-12-05T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "ecc3f7c464ef22a8e80db2a0e56a6c3bdeb0ee81",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2023-09-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "a33d75638c94d09983f3cb64e5d01a0406081c0d",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2023-07-11T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "756ddfad4b0dcb1eeb0063d55c67cd7a2e8c0f8b",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2023-04-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "13dcab7239d3d0e31b445d15ef609be1c829a7a9",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2023-02-13T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "384eec6ff0067128aec3c21ab1656182bc803352",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2022-12-01T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "bf73a41581c579909265fd68f37ab5d7fa6088dc",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2022-09-19T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "be6281cdee3b9d4afb96ef4f57def0522bb95c29",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2022-07-07T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d473f810deacaa2ab7ece877f2bfa64a1fc6c651",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2022-04-24T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   {
+    "repository": "lena-codes/warehouse-tools",
+    "created_at": "2024-11-02T09:00:00Z",
+    "pushed_at": "2025-02-17T17:30:00Z",
+    "is_fork": false,
+    "parent": null,
+    "commits": [
+     {
+      "sha": "4a3a4625fbcad36bcb00d753c94760bbd5c6fbc3",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-02-07T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "9a69ab12bf138ff719b77e02de2be4d34f625dd9",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-01-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "65105d68ac5e38f5615b5e39fee61f1eab19930a",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2025-01-18T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "becccf4a7a3f4e7c288b84f39eaf75a1557d33a1",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2025-01-09T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "4396a5a95c88afecae75821802b1cf1f976e0d15",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-12-30T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "157f152930e3d985d81e06c8414d7dfb302c3a0a",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-12-20T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d622bf4910e1e0a306d3af8e5b23a62760730389",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-12-10T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "3c1aba7ab9bb2d32402d085f93b6fa6e8ca302de",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-12-01T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d26c438666ef036ecaf0e91997e705f798ddb5d9",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2024-11-21T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "da0eb718d7f8f7b9e5cec8c182e5f5881493ef8e",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2024-11-11T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   {
+    "repository": "mira-ml/vision-notes",
+    "created_at": "2023-03-09T09:00:00Z",
+    "pushed_at": "2025-07-21T17:30:00Z",
+    "is_fork": false,
+    "parent": null,
+    "commits": [
+     {
+      "sha": "f50e1358e78b3a241a4e1d747c5ee4d1f45c4916",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-05-03T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "edb98003554471ab44c00609d0715c575efa9cc5",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-02-13T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "7c98e98824136cabfcf03ecaed8b3c6e5f84e01b",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2024-11-27T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "17dec59b0f102851a8a24ea883fd79f9c2b00a94",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2024-09-09T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "9d7560633dc2b4452b6868322993d35822abd07f",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-06-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d08486e04f5706f41dd80aa322f053a604b13657",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-04-05T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "28bd0e83ad8a328ada4fce0be9d7777d20de119b",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-01-17T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "eb39f4e6c2454b26a9f8c45e64066937f66c4fee",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2023-10-30T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "edecdfd6404c404a2e39e4ed344286d13baadbb1",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2023-08-13T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "b36e1b613ac4136b018c4a77640e3ceb15fe63f9",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2023-05-26T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   {
+    "repository": "octo-demo/blog-engine",
+    "created_at": "2023-10-01T09:00:00Z",
+    "pushed_at": "2025-10-02T17:30:00Z",
+    "is_fork": false,
+    "parent": null,
+    "commits": [
+     {
+      "sha": "ee28ce8c9559175413389d7630eece388299235a",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-07-27T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "53e002b32a76e44f89b6f80ef6f7d5e4743a8dc1",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-05-21T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "7a1634360ce63f36076f376d27e073a73f83ed6f",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2025-03-16T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "5977454bc38d2e1ddf861582602f09ea2ad5742b",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2025-01-08T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "91203dec7f1981cc5ac0b88abd76d362e68c618d",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-11-03T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "f77e2b15b79bdf606193d5b00ccdc7cd1403d370",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-08-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "34edb5cff14cfb7d360505223fe73e97d9a534f8",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-06-23T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "12a0334c8f99966833292062c5a0d55b38734e82",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-04-17T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "7759839b3d18a89b8a608af5b8e7b0c4defe5af7",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2024-02-11T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d4becc6510403e5093f0633cb0cbb331311fe155",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2023-12-06T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   {
+    "repository": "ghost-user/broken-fork",
+    "created_at": "2024-09-09T09:00:00Z",
+    "pushed_at": "2024-09-30T17:30:00Z",
+    "is_fork": true,
+    "parent": "acme-demo/stock-keeper",
+    "commits": [
+     {
+      "sha": "16afa3368e994c0dce967047c0c5d3ceb9dabaed",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2024-09-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "f02f06377fd8ffe503e2ca7fd6a0a47c918f151b",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2024-09-26T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d92653a6f3af23f073ac5f47f163a638576631c7",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2024-09-24T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "57a277d37317a5f2cfa961f5e39be65012217372",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2024-09-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "49082dd47fbc4abc47a05bce75fe01519367750c",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-09-20T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "72ef8707cfee3993740b4c14971ebc241c032a50",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-09-18T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "b554588176cbe1173f82cae65fe879b4c55e364c",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-09-16T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "f3ea5dd0b8075878deb17d65fb21db9e9d807482",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-09-14T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "1bb8caedd54d520d001bc3cd487950949f56da6a",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2024-09-12T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "c0ea8d94e200eecb57d821be9b6fe59eda8b4883",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2024-09-10T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   }
+  ]
+ },
+ "candidates": [
+  {
+   "full_name": "acme-demo/stock-keeper",
+   "url": "https://github.com/acme-demo/stock-keeper",
+   "description": "Warehouse stock tracking library",
+   "stars": 412,
+   "forks": 58,
+   "created_at": "2023-06-14T09:00:00Z",
+   "pushed_at": "2025-08-02T17:30:00Z",
+   "is_fork": false,
+   "parent": null,
+   "history": {
+    "commits": [
+     {
+      "sha": "0f91066c549380c0d08f6b6a0fe91868d2fc5929",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-05-23T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "dfa2fe0ac5fd32e48f3741eb24aac7522620c1b7",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-03-13T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "bf7406d2afb66457b04c39956207432e9fc052da",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2025-01-01T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "5ca6e056d5e6b02e6c9be7843442b6ebedfb7266",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2024-10-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "0fce5762ce36ff532be0f35b2b6fd62032fb9d0e",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-08-12T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "0caf37d2dfff7960b20dee1de74ad59d7bfd44e3",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-06-02T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "318e72cc018108b88a934e6dd8ddee9e0e4b61f0",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-03-23T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "e07ea5e259fc8e4c9d970b738477507a67a42c31",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-01-12T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "651c19236077705487748bba522e1b75ac2cc357",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2023-11-02T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "be0d4301485cfce5cdc5b53a08d5b5f93ae047ad",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2023-08-23T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   "score": 67.46,
+   "matches": [
+    {
+     "target_file": "pricing.py",
+     "candidate_file": "discounts.py",
+     "metrics": {
+      "token_sequence": 94.59,
+      "normalized_logic": 94.37,
+      "identifier_overlap": 75.0,
+      "lexical_combined": 91.54,
+      "minilm_similarity": 91.23,
+      "graphcodebert_similarity": 86.08,
+      "combined": 89.57
+     }
+    },
+    {
+     "target_file": "reports.py",
+     "candidate_file": "export.py",
+     "metrics": {
+      "token_sequence": 84.92,
+      "normalized_logic": 88.29,
+      "identifier_overlap": 67.74,
+      "lexical_combined": 84.03,
+      "minilm_similarity": 46.47,
+      "graphcodebert_similarity": 61.41,
+      "combined": 68.6
+     }
+    },
+    {
+     "target_file": "orders.py",
+     "candidate_file": "purchases.py",
+     "metrics": {
+      "token_sequence": 81.29,
+      "normalized_logic": 80.99,
+      "identifier_overlap": 40.54,
+      "lexical_combined": 75.03,
+      "minilm_similarity": 63.04,
+      "graphcodebert_similarity": 58.36,
+      "combined": 66.8
+     }
+    },
+    {
+     "target_file": "inventory.py",
+     "candidate_file": "stock.py",
+     "metrics": {
+      "token_sequence": 77.05,
+      "normalized_logic": 79.63,
+      "identifier_overlap": 56.1,
+      "lexical_combined": 75.2,
+      "minilm_similarity": 47.1,
+      "graphcodebert_similarity": 49.4,
+      "combined": 60.55
+     }
+    },
+    {
+     "target_file": "utils.py",
+     "candidate_file": "helpers.py",
+     "metrics": {
+      "token_sequence": 54.55,
+      "normalized_logic": 53.76,
+      "identifier_overlap": 43.48,
+      "lexical_combined": 52.49,
+      "minilm_similarity": 52.76,
+      "graphcodebert_similarity": 50.27,
+      "combined": 51.77
+     }
+    },
+    {
+     "target_file": "api.py",
+     "candidate_file": "purchases.py",
+     "metrics": {
+      "token_sequence": 25.37,
+      "normalized_logic": 25.44,
+      "identifier_overlap": 8.16,
+      "lexical_combined": 22.82,
+      "minilm_similarity": 43.94,
+      "graphcodebert_similarity": 29.42,
+      "combined": 29.35
+     }
+    },
+    {
+     "target_file": "tests_inventory.py",
+     "candidate_file": "stock.py",
+     "metrics": {
+      "token_sequence": 19.15,
+      "normalized_logic": 20.39,
+      "identifier_overlap": 6.25,
+      "lexical_combined": 17.84,
+      "minilm_similarity": 28.46,
+      "graphcodebert_similarity": 33.32,
+      "combined": 25.38
+     }
+    },
+    {
+     "target_file": "config.py",
+     "candidate_file": "export.py",
+     "metrics": {
+      "token_sequence": 18.82,
+      "normalized_logic": 17.39,
+      "identifier_overlap": 6.06,
+      "lexical_combined": 16.19,
+      "minilm_similarity": 19.22,
+      "graphcodebert_similarity": 19.34,
+      "combined": 17.9
+     }
+    }
+   ]
+  },
+  {
+   "full_name": "northwind-labs/inventory-lite",
+   "url": "https://github.com/northwind-labs/inventory-lite",
+   "description": "Lightweight inventory helpers",
+   "stars": 980,
+   "forks": 140,
+   "created_at": "2025-01-20T09:00:00Z",
+   "pushed_at": "2025-09-30T17:30:00Z",
+   "is_fork": false,
+   "parent": null,
+   "history": {
+    "commits": [
+     {
+      "sha": "135994948c045d58c4ee679900493d09c396fd29",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-09-07T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "63c5fa9d36b0c8d34c65d41df374ce48f82894b0",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-08-15T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "23b5c90e504c079b8080313e1e44c7cb352043e6",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2025-07-23T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "f9fe1c949ec7ff8d023f2b2e847b2f6722700a44",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2025-06-30T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "69f58f2a261335e9a554be6dcc114c214d04387a",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2025-06-07T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "94b75b2fc526781ec8519a561528661cb4ba3cd6",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2025-05-15T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "f9869640af71fed4fda80b550f9e582f23327085",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2025-04-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "c7698318d15afd4f01debc1fe8d328da5bde0d05",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2025-03-30T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "1e67da70fc4e10ef4c9031b99a87ec4bcc55a5ee",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2025-03-07T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "42fb063ea5d8b090bf414a659e6396fe28a6407e",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2025-02-12T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   "score": 57.65,
+   "matches": [
+    {
+     "target_file": "pricing.py",
+     "candidate_file": "pricing.py",
+     "metrics": {
+      "token_sequence": 100.0,
+      "normalized_logic": 100.0,
+      "identifier_overlap": 100.0,
+      "lexical_combined": 100.0,
+      "minilm_similarity": 100.0,
+      "graphcodebert_similarity": 100.0,
+      "combined": 100.0
+     }
+    },
+    {
+     "target_file": "utils.py",
+     "candidate_file": "utils.py",
+     "metrics": {
+      "token_sequence": 87.64,
+      "normalized_logic": 85.33,
+      "identifier_overlap": 77.78,
+      "lexical_combined": 85.01,
+      "minilm_similarity": 92.07,
+      "graphcodebert_similarity": 91.53,
+      "combined": 88.7
+     }
+    },
+    {
+     "target_file": "inventory.py",
+     "candidate_file": "pricing.py",
+     "metrics": {
+      "token_sequence": 22.57,
+      "normalized_logic": 24.03,
+      "identifier_overlap": 21.05,
+      "lexical_combined": 23.07,
+      "minilm_similarity": 46.51,
+      "graphcodebert_similarity": 47.57,
+      "combined": 36.33
+     }
+    },
+    {
+     "target_file": "reports.py",
+     "candidate_file": "utils.py",
+     "metrics": {
+      "token_sequence": 27.43,
+      "normalized_logic": 28.43,
+      "identifier_overlap": 10.42,
+      "lexical_combined": 25.38,
+      "minilm_similarity": 29.65,
+      "graphcodebert_similarity": 43.19,
+      "combined": 32.47
+     }
+    },
+    {
+     "target_file": "orders.py",
+     "candidate_file": "utils.py",
+     "metrics": {
+      "token_sequence": 27.62,
+      "normalized_logic": 29.95,
+      "identifier_overlap": 10.42,
+      "lexical_combined": 26.2,
+      "minilm_similarity": 27.91,
+      "graphcodebert_similarity": 38.23,
+      "combined": 30.75
+     }
+    },
+    {
+     "target_file": "tests_inventory.py",
+     "candidate_file": "utils.py",
+     "metrics": {
+      "token_sequence": 20.1,
+      "normalized_logic": 24.58,
+      "identifier_overlap": 4.55,
+      "lexical_combined": 20.01,
+      "minilm_similarity": 26.38,
+      "graphcodebert_similarity": 36.3,
+      "combined": 26.99
+     }
+    },
+    {
+     "target_file": "api.py",
+     "candidate_file": "utils.py",
+     "metrics": {
+      "token_sequence": 16.59,
+      "normalized_logic": 18.65,
+      "identifier_overlap": 5.88,
+      "lexical_combined": 16.02,
+      "minilm_similarity": 15.97,
+      "graphcodebert_similarity": 33.31,
+      "combined": 22.06
+     }
+    },
+    {
+     "target_file": "config.py",
+     "candidate_file": "utils.py",
+     "metrics": {
+      "token_sequence": 19.44,
+      "normalized_logic": 24.78,
+      "identifier_overlap": 2.86,
+      "lexical_combined": 19.62,
+      "minilm_similarity": 16.75,
+      "graphcodebert_similarity": 15.16,
+      "combined": 17.49
+     }
+    }
+   ]
+  },
+  {
+   "full_name": "dev-sam/shop-backend",
+   "url": "https://github.com/dev-sam/shop-backend",
+   "description": "Small shop backend in Flask",
+   "stars": 230,
+   "forks": 31,
+   "created_at": "2024-08-03T09:00:00Z",
+   "pushed_at": "2025-06-11T17:30:00Z",
+   "is_fork": true,
+   "parent": "shopkit/shop-backend",
+   "history": {
+    "commits": [
+     {
+      "sha": "caba61e70086ff3d88e8df6b00b6d0dd7a4869ee",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-05-13T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "462e9028f215b3b65a20c8020c557b1b60faeb04",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-04-15T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "edd74efd4cc8c08e6e40aa1a79feb783dfb51a92",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2025-03-17T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "be2da8ef66921e91ff8108e4f20ed84c6cb51fdc",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2025-02-17T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "96888813b507a515274043a4e355f62cc77ab711",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2025-01-20T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "5bb618a1b1a6bddc806dd6f205140d9533b96ca5",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-12-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "da074aac2defb3c24173be74eacdb7784d07a2dc",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-11-24T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "8453c8cb50d8c2265fde35b8df6cb14857cbff6c",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-10-27T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "679bd0b75ee76d60c239efe33602c96c0aa2bc14",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2024-09-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "a636eec20b496a1aa019c902725713af58ff4192",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2024-08-31T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   "score": 54.7,
+   "matches": [
+    {
+     "target_file": "config.py",
+     "candidate_file": "settings.py",
+     "metrics": {
+      "token_sequence": 97.73,
+      "normalized_logic": 100.0,
+      "identifier_overlap": 80.0,
+      "lexical_combined": 96.2,
+      "minilm_similarity": 96.15,
+      "graphcodebert_similarity": 93.02,
+      "combined": 95.08
+     }
+    },
+    {
+     "target_file": "api.py",
+     "candidate_file": "routes.py",
+     "metrics": {
+      "token_sequence": 95.35,
+      "normalized_logic": 96.26,
+      "identifier_overlap": 80.0,
+      "lexical_combined": 93.5,
+      "minilm_similarity": 91.46,
+      "graphcodebert_similarity": 86.91,
+      "combined": 90.79
+     }
+    },
+    {
+     "target_file": "reports.py",
+     "candidate_file": "routes.py",
+     "metrics": {
+      "token_sequence": 30.59,
+      "normalized_logic": 26.61,
+      "identifier_overlap": 12.77,
+      "lexical_combined": 25.92,
+      "minilm_similarity": 41.86,
+      "graphcodebert_similarity": 33.68,
+      "combined": 31.82
+     }
+    },
+    {
+     "target_file": "orders.py",
+     "candidate_file": "routes.py",
+     "metrics": {
+      "token_sequence": 15.67,
+      "normalized_logic": 22.81,
+      "identifier_overlap": 12.77,
+      "lexical_combined": 18.8,
+      "minilm_similarity": 40.85,
+      "graphcodebert_similarity": 33.55,
+      "combined": 28.37
+     }
+    },
+    {
+     "target_file": "inventory.py",
+     "candidate_file": "routes.py",
+     "metrics": {
+      "token_sequence": 17.95,
+      "normalized_logic": 13.38,
+      "identifier_overlap": 9.26,
+      "lexical_combined": 14.36,
+      "minilm_similarity": 27.51,
+      "graphcodebert_similarity": 44.21,
+      "combined": 27.44
+     }
+    },
+    {
+     "target_file": "tests_inventory.py",
+     "candidate_file": "routes.py",
+     "metrics": {
+      "token_sequence": 21.93,
+      "normalized_logic": 30.0,
+      "identifier_overlap": 6.98,
+      "lexical_combined": 23.72,
+      "minilm_similarity": 24.31,
+      "graphcodebert_similarity": 28.63,
+      "combined": 25.56
+     }
+    },
+    {
+     "target_file": "utils.py",
+     "candidate_file": "routes.py",
+     "metrics": {
+      "token_sequence": 21.26,
+      "normalized_logic": 22.22,
+      "identifier_overlap": 6.67,
+      "lexical_combined": 19.55,
+      "minilm_similarity": 21.1,
+      "graphcodebert_similarity": 21.97,
+      "combined": 20.71
+     }
+    },
+    {
+     "target_file": "pricing.py",
+     "candidate_file": "db.py",
+     "metrics": {
+      "token_sequence": 14.14,
+      "normalized_logic": 14.58,
+      "identifier_overlap": 9.52,
+      "lexical_combined": 13.67,
+      "minilm_similarity": 21.87,
+      "graphcodebert_similarity": 25.58,
+      "combined": 19.48
+     }
+    }
+   ]
+  },
+  {
+   "full_name": "zed-labs/chess-engine",
+   "url": "https://github.com/zed-labs/chess-engine",
+   "description": "Toy chess engine",
+   "stars": 150,
+   "forks": 22,
+   "created_at": "2024-01-18T09:00:00Z",
+   "pushed_at": "2025-03-03T17:30:00Z",
+   "is_fork": false,
+   "parent": null,
+   "history": {
+    "commits": [
+     {
+      "sha": "f29d19345bff180cb8ecd27e184bb29964dfb2d1",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-01-24T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "50e16f1424cb6e517b92fd7fbaea695b8a7b8353",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2024-12-18T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "2e175461f0f710ef289811427a45e184fc9b6ac2",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2024-11-11T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "098f0becff641cf612e4d070571872eda65d2a3a",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2024-10-04T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "50485eb9abb05e7cdaf48b5def20db1f1fd73d1b",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-08-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "a7d39b1339460f762df12e4aed9848f95bf3b7ed",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-07-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "9b75d55a53c9711fae13f24f497e63f56ef516ae",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-06-15T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d4e3cc2f5e4d7f7fff02d20b26a926c2ce0f439f",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-05-08T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "53e1d85b28231af321bdbd766fdc1760511f8781",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2024-04-01T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "60cf90a71e7e58b7ffd216d48c4d307e678a16c7",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2024-02-24T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   "score": 24.51,
+   "matches": [
+    {
+     "target_file": "inventory.py",
+     "candidate_file": "board.py",
+     "metrics": {
+      "token_sequence": 16.19,
+      "normalized_logic": 17.99,
+      "identifier_overlap": 19.44,
+      "lexical_combined": 17.58,
+      "minilm_similarity": 41.69,
+      "graphcodebert_similarity": 37.62,
+      "combined": 29.42
+     }
+    },
+    {
+     "target_file": "utils.py",
+     "candidate_file": "board.py",
+     "metrics": {
+      "token_sequence": 24.76,
+      "normalized_logic": 26.37,
+      "identifier_overlap": 14.29,
+      "lexical_combined": 24.0,
+      "minilm_similarity": 15.99,
+      "graphcodebert_similarity": 39.23,
+      "combined": 27.73
+     }
+    },
+    {
+     "target_file": "tests_inventory.py",
+     "candidate_file": "board.py",
+     "metrics": {
+      "token_sequence": 17.46,
+      "normalized_logic": 18.33,
+      "identifier_overlap": 11.11,
+      "lexical_combined": 16.94,
+      "minilm_similarity": 35.79,
+      "graphcodebert_similarity": 32.26,
+      "combined": 26.07
+     }
+    },
+    {
+     "target_file": "orders.py",
+     "candidate_file": "board.py",
+     "metrics": {
+      "token_sequence": 12.05,
+      "normalized_logic": 16.22,
+      "identifier_overlap": 8.82,
+      "lexical_combined": 13.65,
+      "minilm_similarity": 17.41,
+      "graphcodebert_similarity": 29.25,
+      "combined": 19.86
+     }
+    },
+    {
+     "target_file": "pricing.py",
+     "candidate_file": "board.py",
+     "metrics": {
+      "token_sequence": 11.88,
+      "normalized_logic": 16.33,
+      "identifier_overlap": 4.17,
+      "lexical_combined": 12.95,
+      "minilm_similarity": 18.73,
+      "graphcodebert_similarity": 28.3,
+      "combined": 19.48
+     }
+    },
+    {
+     "target_file": "reports.py",
+     "candidate_file": "board.py",
+     "metrics": {
+      "token_sequence": 9.15,
+      "normalized_logic": 11.59,
+      "identifier_overlap": 8.82,
+      "lexical_combined": 10.32,
+      "minilm_similarity": 19.52,
+      "graphcodebert_similarity": 25.1,
+      "combined": 17.33
+     }
+    },
+    {
+     "target_file": "api.py",
+     "candidate_file": "board.py",
+     "metrics": {
+      "token_sequence": 10.26,
+      "normalized_logic": 11.94,
+      "identifier_overlap": 2.7,
+      "lexical_combined": 9.97,
+      "minilm_similarity": 11.47,
+      "graphcodebert_similarity": 20.41,
+      "combined": 13.92
+     }
+    },
+    {
+     "target_file": "config.py",
+     "candidate_file": "board.py",
+     "metrics": {
+      "token_sequence": 8.45,
+      "normalized_logic": 11.11,
+      "identifier_overlap": 0.0,
+      "lexical_combined": 8.51,
+      "minilm_similarity": 4.9,
+      "graphcodebert_similarity": 8.22,
+      "combined": 7.69
+     }
+    }
+   ]
+  },
+  {
+   "full_name": "kai-dev/todo-cli",
+   "url": "https://github.com/kai-dev/todo-cli",
+   "description": "Command line todo list",
+   "stars": 1500,
+   "forks": 210,
+   "created_at": "2022-02-10T09:00:00Z",
+   "pushed_at": "2024-05-01T17:30:00Z",
+   "is_fork": false,
+   "parent": null,
+   "history": {
+    "commits": [
+     {
+      "sha": "eeb5890279f6189e3752889f6f90d1a6b6794f1a",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2024-02-17T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "530aef87388032a2fe4a31845938b496b278eec1",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2023-12-05T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "ecc3f7c464ef22a8e80db2a0e56a6c3bdeb0ee81",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2023-09-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "a33d75638c94d09983f3cb64e5d01a0406081c0d",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2023-07-11T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "756ddfad4b0dcb1eeb0063d55c67cd7a2e8c0f8b",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2023-04-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "13dcab7239d3d0e31b445d15ef609be1c829a7a9",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2023-02-13T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "384eec6ff0067128aec3c21ab1656182bc803352",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2022-12-01T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "bf73a41581c579909265fd68f37ab5d7fa6088dc",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2022-09-19T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "be6281cdee3b9d4afb96ef4f57def0522bb95c29",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2022-07-07T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d473f810deacaa2ab7ece877f2bfa64a1fc6c651",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2022-04-24T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   "score": 22.32,
+   "matches": [
+    {
+     "target_file": "reports.py",
+     "candidate_file": "todo.py",
+     "metrics": {
+      "token_sequence": 27.12,
+      "normalized_logic": 22.5,
+      "identifier_overlap": 25.0,
+      "lexical_combined": 24.49,
+      "minilm_similarity": 39.79,
+      "graphcodebert_similarity": 34.86,
+      "combined": 31.18
+     }
+    },
+    {
+     "target_file": "tests_inventory.py",
+     "candidate_file": "todo.py",
+     "metrics": {
+      "token_sequence": 18.67,
+      "normalized_logic": 19.72,
+      "identifier_overlap": 6.45,
+      "lexical_combined": 17.36,
+      "minilm_similarity": 21.93,
+      "graphcodebert_similarity": 24.85,
+      "combined": 20.9
+     }
+    },
+    {
+     "target_file": "utils.py",
+     "candidate_file": "todo.py",
+     "metrics": {
+      "token_sequence": 26.36,
+      "normalized_logic": 19.47,
+      "identifier_overlap": 9.38,
+      "lexical_combined": 20.37,
+      "minilm_similarity": 10.86,
+      "graphcodebert_similarity": 24.62,
+      "combined": 19.96
+     }
+    },
+    {
+     "target_file": "api.py",
+     "candidate_file": "todo.py",
+     "metrics": {
+      "token_sequence": 14.44,
+      "normalized_logic": 16.67,
+      "identifier_overlap": 7.89,
+      "lexical_combined": 14.57,
+      "minilm_similarity": 19.05,
+      "graphcodebert_similarity": 27.23,
+      "combined": 19.9
+     }
+    },
+    {
+     "target_file": "orders.py",
+     "candidate_file": "todo.py",
+     "metrics": {
+      "token_sequence": 13.68,
+      "normalized_logic": 15.29,
+      "identifier_overlap": 8.11,
+      "lexical_combined": 13.65,
+      "minilm_similarity": 9.64,
+      "graphcodebert_similarity": 33.13,
+      "combined": 19.67
+     }
+    },
+    {
+     "target_file": "config.py",
+     "candidate_file": "todo.py",
+     "metrics": {
+      "token_sequence": 18.95,
+      "normalized_logic": 26.32,
+      "identifier_overlap": 4.55,
+      "lexical_combined": 20.47,
+      "minilm_similarity": 24.43,
+      "graphcodebert_similarity": 14.77,
+      "combined": 19.27
+     }
+    },
+    {
+     "target_file": "inventory.py",
+     "candidate_file": "todo.py",
+     "metrics": {
+      "token_sequence": 11.11,
+      "normalized_logic": 15.17,
+      "identifier_overlap": 4.55,
+      "lexical_combined": 12.15,
+      "minilm_similarity": 10.67,
+      "graphcodebert_similarity": 25.29,
+      "combined": 16.45
+     }
+    },
+    {
+     "target_file": "pricing.py",
+     "candidate_file": "todo.py",
+     "metrics": {
+      "token_sequence": 25.6,
+      "normalized_logic": 16.67,
+      "identifier_overlap": 7.69,
+      "lexical_combined": 18.45,
+      "minilm_similarity": 11.67,
+      "graphcodebert_similarity": 16.39,
+      "combined": 16.37
+     }
+    }
+   ]
+  },
+  {
+   "full_name": "lena-codes/warehouse-tools",
+   "url": "https://github.com/lena-codes/warehouse-tools",
+   "description": "Barcode and label utilities",
+   "stars": 65,
+   "forks": 9,
+   "created_at": "2024-11-02T09:00:00Z",
+   "pushed_at": "2025-02-17T17:30:00Z",
+   "is_fork": false,
+   "parent": null,
+   "history": {
+    "commits": [
+     {
+      "sha": "4a3a4625fbcad36bcb00d753c94760bbd5c6fbc3",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-02-07T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "9a69ab12bf138ff719b77e02de2be4d34f625dd9",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-01-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "65105d68ac5e38f5615b5e39fee61f1eab19930a",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2025-01-18T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "becccf4a7a3f4e7c288b84f39eaf75a1557d33a1",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2025-01-09T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "4396a5a95c88afecae75821802b1cf1f976e0d15",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-12-30T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "157f152930e3d985d81e06c8414d7dfb302c3a0a",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-12-20T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d622bf4910e1e0a306d3af8e5b23a62760730389",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-12-10T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "3c1aba7ab9bb2d32402d085f93b6fa6e8ca302de",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-12-01T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d26c438666ef036ecaf0e91997e705f798ddb5d9",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2024-11-21T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "da0eb718d7f8f7b9e5cec8c182e5f5881493ef8e",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2024-11-11T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   "score": 21.69,
+   "matches": [
+    {
+     "target_file": "reports.py",
+     "candidate_file": "scan.py",
+     "metrics": {
+      "token_sequence": 15.2,
+      "normalized_logic": 12.0,
+      "identifier_overlap": 8.57,
+      "lexical_combined": 12.61,
+      "minilm_similarity": 35.64,
+      "graphcodebert_similarity": 35.58,
+      "combined": 25.26
+     }
+    },
+    {
+     "target_file": "pricing.py",
+     "candidate_file": "scan.py",
+     "metrics": {
+      "token_sequence": 15.13,
+      "normalized_logic": 18.18,
+      "identifier_overlap": 13.04,
+      "lexical_combined": 16.34,
+      "minilm_similarity": 20.52,
+      "graphcodebert_similarity": 32.03,
+      "combined": 22.67
+     }
+    },
+    {
+     "target_file": "utils.py",
+     "candidate_file": "scan.py",
+     "metrics": {
+      "token_sequence": 22.76,
+      "normalized_logic": 29.13,
+      "identifier_overlap": 10.0,
+      "lexical_combined": 24.03,
+      "minilm_similarity": 11.68,
+      "graphcodebert_similarity": 24.75,
+      "combined": 21.81
+     }
+    },
+    {
+     "target_file": "orders.py",
+     "candidate_file": "labels.py",
+     "metrics": {
+      "token_sequence": 9.82,
+      "normalized_logic": 11.76,
+      "identifier_overlap": 6.45,
+      "lexical_combined": 10.29,
+      "minilm_similarity": 30.05,
+      "graphcodebert_similarity": 26.07,
+      "combined": 19.77
+     }
+    },
+    {
+     "target_file": "inventory.py",
+     "candidate_file": "scan.py",
+     "metrics": {
+      "token_sequence": 6.14,
+      "normalized_logic": 14.93,
+      "identifier_overlap": 12.82,
+      "lexical_combined": 11.53,
+      "minilm_similarity": 21.84,
+      "graphcodebert_similarity": 26.76,
+      "combined": 18.92
+     }
+    },
+    {
+     "target_file": "config.py",
+     "candidate_file": "scan.py",
+     "metrics": {
+      "token_sequence": 13.48,
+      "normalized_logic": 24.24,
+      "identifier_overlap": 0.0,
+      "lexical_combined": 16.84,
+      "minilm_similarity": 35.81,
+      "graphcodebert_similarity": 9.09,
+      "combined": 17.92
+     }
+    },
+    {
+     "target_file": "tests_inventory.py",
+     "candidate_file": "scan.py",
+     "metrics": {
+      "token_sequence": 12.5,
+      "normalized_logic": 16.67,
+      "identifier_overlap": 3.33,
+      "lexical_combined": 13.21,
+      "minilm_similarity": 9.23,
+      "graphcodebert_similarity": 27.73,
+      "combined": 17.5
+     }
+    },
+    {
+     "target_file": "api.py",
+     "candidate_file": "scan.py",
+     "metrics": {
+      "token_sequence": 12.64,
+      "normalized_logic": 13.7,
+      "identifier_overlap": 5.41,
+      "lexical_combined": 12.09,
+      "minilm_similarity": 6.98,
+      "graphcodebert_similarity": 26.35,
+      "combined": 16.06
+     }
+    }
+   ]
+  },
+  {
+   "full_name": "mira-ml/vision-notes",
+   "url": "https://github.com/mira-ml/vision-notes",
+   "description": "Notes on computer vision",
+   "stars": 320,
+   "forks": 45,
+   "created_at": "2023-03-09T09:00:00Z",
+   "pushed_at": "2025-07-21T17:30:00Z",
+   "is_fork": false,
+   "parent": null,
+   "history": {
+    "commits": [
+     {
+      "sha": "f50e1358e78b3a241a4e1d747c5ee4d1f45c4916",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-05-03T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "edb98003554471ab44c00609d0715c575efa9cc5",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-02-13T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "7c98e98824136cabfcf03ecaed8b3c6e5f84e01b",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2024-11-27T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "17dec59b0f102851a8a24ea883fd79f9c2b00a94",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2024-09-09T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "9d7560633dc2b4452b6868322993d35822abd07f",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-06-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d08486e04f5706f41dd80aa322f053a604b13657",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-04-05T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "28bd0e83ad8a328ada4fce0be9d7777d20de119b",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-01-17T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "eb39f4e6c2454b26a9f8c45e64066937f66c4fee",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2023-10-30T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "edecdfd6404c404a2e39e4ed344286d13baadbb1",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2023-08-13T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "b36e1b613ac4136b018c4a77640e3ceb15fe63f9",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2023-05-26T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   "score": 21.47,
+   "matches": [
+    {
+     "target_file": "utils.py",
+     "candidate_file": "train.py",
+     "metrics": {
+      "token_sequence": 30.91,
+      "normalized_logic": 33.33,
+      "identifier_overlap": 10.0,
+      "lexical_combined": 28.98,
+      "minilm_similarity": 20.41,
+      "graphcodebert_similarity": 34.16,
+      "combined": 29.08
+     }
+    },
+    {
+     "target_file": "config.py",
+     "candidate_file": "train.py",
+     "metrics": {
+      "token_sequence": 21.05,
+      "normalized_logic": 27.12,
+      "identifier_overlap": 5.0,
+      "lexical_combined": 21.68,
+      "minilm_similarity": 13.66,
+      "graphcodebert_similarity": 26.73,
+      "combined": 21.84
+     }
+    },
+    {
+     "target_file": "reports.py",
+     "candidate_file": "train.py",
+     "metrics": {
+      "token_sequence": 16.46,
+      "normalized_logic": 18.18,
+      "identifier_overlap": 11.76,
+      "lexical_combined": 16.62,
+      "minilm_similarity": 17.67,
+      "graphcodebert_similarity": 27.48,
+      "combined": 20.63
+     }
+    },
+    {
+     "target_file": "orders.py",
+     "candidate_file": "train.py",
+     "metrics": {
+      "token_sequence": 16.37,
+      "normalized_logic": 18.3,
+      "identifier_overlap": 8.57,
+      "lexical_combined": 16.17,
+      "minilm_similarity": 13.47,
+      "graphcodebert_similarity": 26.51,
+      "combined": 19.25
+     }
+    },
+    {
+     "target_file": "pricing.py",
+     "candidate_file": "train.py",
+     "metrics": {
+      "token_sequence": 16.98,
+      "normalized_logic": 17.48,
+      "identifier_overlap": 8.33,
+      "lexical_combined": 15.93,
+      "minilm_similarity": 14.67,
+      "graphcodebert_similarity": 18.35,
+      "combined": 16.53
+     }
+    },
+    {
+     "target_file": "api.py",
+     "candidate_file": "train.py",
+     "metrics": {
+      "token_sequence": 12.42,
+      "normalized_logic": 14.39,
+      "identifier_overlap": 8.33,
+      "lexical_combined": 12.79,
+      "minilm_similarity": 6.66,
+      "graphcodebert_similarity": 22.13,
+      "combined": 14.83
+     }
+    },
+    {
+     "target_file": "tests_inventory.py",
+     "candidate_file": "train.py",
+     "metrics": {
+      "token_sequence": 15.27,
+      "normalized_logic": 16.0,
+      "identifier_overlap": 6.9,
+      "lexical_combined": 14.38,
+      "minilm_similarity": 7.33,
+      "graphcodebert_similarity": 12.97,
+      "combined": 12.48
+     }
+    },
+    {
+     "target_file": "inventory.py",
+     "candidate_file": "train.py",
+     "metrics": {
+      "token_sequence": 9.3,
+      "normalized_logic": 10.31,
+      "identifier_overlap": 7.32,
+      "lexical_combined": 9.51,
+      "minilm_similarity": 5.68,
+      "graphcodebert_similarity": 19.77,
+      "combined": 12.33
+     }
+    }
+   ]
+  },
+  {
+   "full_name": "octo-demo/blog-engine",
+   "url": "https://github.com/octo-demo/blog-engine",
+   "description": "Static blog generator",
+   "stars": 870,
+   "forks": 120,
+   "created_at": "2023-10-01T09:00:00Z",
+   "pushed_at": "2025-10-02T17:30:00Z",
+   "is_fork": false,
+   "parent": null,
+   "history": {
+    "commits": [
+     {
+      "sha": "ee28ce8c9559175413389d7630eece388299235a",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2025-07-27T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "53e002b32a76e44f89b6f80ef6f7d5e4743a8dc1",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2025-05-21T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "7a1634360ce63f36076f376d27e073a73f83ed6f",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2025-03-16T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "5977454bc38d2e1ddf861582602f09ea2ad5742b",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2025-01-08T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "91203dec7f1981cc5ac0b88abd76d362e68c618d",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-11-03T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "f77e2b15b79bdf606193d5b00ccdc7cd1403d370",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-08-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "34edb5cff14cfb7d360505223fe73e97d9a534f8",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-06-23T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "12a0334c8f99966833292062c5a0d55b38734e82",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-04-17T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "7759839b3d18a89b8a608af5b8e7b0c4defe5af7",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2024-02-11T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d4becc6510403e5093f0633cb0cbb331311fe155",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2023-12-06T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   "score": 21.04,
+   "matches": [
+    {
+     "target_file": "utils.py",
+     "candidate_file": "render.py",
+     "metrics": {
+      "token_sequence": 16.22,
+      "normalized_logic": 21.43,
+      "identifier_overlap": 7.69,
+      "lexical_combined": 17.54,
+      "minilm_similarity": 15.08,
+      "graphcodebert_similarity": 43.94,
+      "combined": 26.29
+     }
+    },
+    {
+     "target_file": "reports.py",
+     "candidate_file": "feed.py",
+     "metrics": {
+      "token_sequence": 13.42,
+      "normalized_logic": 15.15,
+      "identifier_overlap": 13.33,
+      "lexical_combined": 14.27,
+      "minilm_similarity": 16.7,
+      "graphcodebert_similarity": 32.78,
+      "combined": 21.23
+     }
+    },
+    {
+     "target_file": "orders.py",
+     "candidate_file": "feed.py",
+     "metrics": {
+      "token_sequence": 9.88,
+      "normalized_logic": 12.68,
+      "identifier_overlap": 13.33,
+      "lexical_combined": 11.79,
+      "minilm_similarity": 28.95,
+      "graphcodebert_similarity": 26.94,
+      "combined": 20.52
+     }
+    },
+    {
+     "target_file": "api.py",
+     "candidate_file": "render.py",
+     "metrics": {
+      "token_sequence": 11.11,
+      "normalized_logic": 14.17,
+      "identifier_overlap": 6.25,
+      "lexical_combined": 11.91,
+      "minilm_similarity": 19.83,
+      "graphcodebert_similarity": 30.61,
+      "combined": 20.04
+     }
+    },
+    {
+     "target_file": "pricing.py",
+     "candidate_file": "feed.py",
+     "metrics": {
+      "token_sequence": 10.31,
+      "normalized_logic": 10.87,
+      "identifier_overlap": 10.0,
+      "lexical_combined": 10.54,
+      "minilm_similarity": 17.52,
+      "graphcodebert_similarity": 25.38,
+      "combined": 17.13
+     }
+    },
+    {
+     "target_file": "config.py",
+     "candidate_file": "feed.py",
+     "metrics": {
+      "token_sequence": 8.96,
+      "normalized_logic": 12.5,
+      "identifier_overlap": 0.0,
+      "lexical_combined": 9.38,
+      "minilm_similarity": 5.24,
+      "graphcodebert_similarity": 31.8,
+      "combined": 16.4
+     }
+    },
+    {
+     "target_file": "tests_inventory.py",
+     "candidate_file": "render.py",
+     "metrics": {
+      "token_sequence": 4.55,
+      "normalized_logic": 10.62,
+      "identifier_overlap": 4.0,
+      "lexical_combined": 7.5,
+      "minilm_similarity": 5.95,
+      "graphcodebert_similarity": 31.11,
+      "combined": 15.45
+     }
+    },
+    {
+     "target_file": "inventory.py",
+     "candidate_file": "feed.py",
+     "metrics": {
+      "token_sequence": 9.71,
+      "normalized_logic": 12.02,
+      "identifier_overlap": 11.11,
+      "lexical_combined": 11.08,
+      "minilm_similarity": 9.69,
+      "graphcodebert_similarity": 23.08,
+      "combined": 15.0
+     }
+    }
+   ]
+  },
+  {
+   "full_name": "ghost-user/broken-fork",
+   "url": "https://github.com/ghost-user/broken-fork",
+   "description": "Fork that can no longer be cloned",
+   "stars": 3,
+   "forks": 0,
+   "created_at": "2024-09-09T09:00:00Z",
+   "pushed_at": "2024-09-30T17:30:00Z",
+   "is_fork": true,
+   "parent": "acme-demo/stock-keeper",
+   "history": {
+    "commits": [
+     {
+      "sha": "16afa3368e994c0dce967047c0c5d3ceb9dabaed",
+      "commit": {
+       "message": "Tests #10",
+       "author": {
+        "name": "Alex",
+        "date": "2024-09-28T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "f02f06377fd8ffe503e2ca7fd6a0a47c918f151b",
+      "commit": {
+       "message": "Update docs #9",
+       "author": {
+        "name": "Priya",
+        "date": "2024-09-26T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "d92653a6f3af23f073ac5f47f163a638576631c7",
+      "commit": {
+       "message": "Refactor #8",
+       "author": {
+        "name": "Sam",
+        "date": "2024-09-24T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "57a277d37317a5f2cfa961f5e39be65012217372",
+      "commit": {
+       "message": "Fix bug #7",
+       "author": {
+        "name": "Alex",
+        "date": "2024-09-22T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "49082dd47fbc4abc47a05bce75fe01519367750c",
+      "commit": {
+       "message": "Add feature #6",
+       "author": {
+        "name": "Priya",
+        "date": "2024-09-20T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "72ef8707cfee3993740b4c14971ebc241c032a50",
+      "commit": {
+       "message": "Tests #5",
+       "author": {
+        "name": "Sam",
+        "date": "2024-09-18T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "b554588176cbe1173f82cae65fe879b4c55e364c",
+      "commit": {
+       "message": "Update docs #4",
+       "author": {
+        "name": "Alex",
+        "date": "2024-09-16T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "f3ea5dd0b8075878deb17d65fb21db9e9d807482",
+      "commit": {
+       "message": "Refactor #3",
+       "author": {
+        "name": "Priya",
+        "date": "2024-09-14T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "1bb8caedd54d520d001bc3cd487950949f56da6a",
+      "commit": {
+       "message": "Fix bug #2",
+       "author": {
+        "name": "Sam",
+        "date": "2024-09-12T10:00:00Z"
+       }
+      }
+     },
+     {
+      "sha": "c0ea8d94e200eecb57d821be9b6fe59eda8b4883",
+      "commit": {
+       "message": "Add feature #1",
+       "author": {
+        "name": "Alex",
+        "date": "2024-09-10T10:00:00Z"
+       }
+      }
+     }
+    ],
+    "pull_requests": [
+     {
+      "number": 0
+     },
+     {
+      "number": 1
+     },
+     {
+      "number": 2
+     },
+     {
+      "number": 3
+     }
+    ],
+    "contributors": [
+     {
+      "login": "alex"
+     },
+     {
+      "login": "sam"
+     },
+     {
+      "login": "priya"
+     }
+    ],
+    "forks": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     }
+    ],
+    "branches": [
+     {
+      "name": "main"
+     }
+    ],
+    "tags": [
+     {
+      "name": "v1.0"
+     }
+    ]
+   },
+   "error": "git clone failed: repository not found",
+   "score": 0,
+   "matches": []
+  }
+ ],
+ "similarity_window": {
+  "limit": 10,
+  "retrieved": 9,
+  "model_status": {
+   "minilm": "loaded",
+   "graphcodebert": "loaded"
+  },
+  "ranking": "Code similarity only; stars/forks are not part of score."
+ },
+ "restructuring_window": {
+  "reviews": [
+   {
+    "repository": "acme-demo/stock-keeper",
+    "repository_url": "https://github.com/acme-demo/stock-keeper",
+    "target_file": "pricing.py",
+    "candidate_file": "discounts.py",
+    "metrics": {
+     "token_sequence": 94.59,
+     "normalized_logic": 94.37,
+     "identifier_overlap": 75.0,
+     "lexical_combined": 91.54,
+     "minilm_similarity": 91.23,
+     "graphcodebert_similarity": 86.08,
+     "combined": 89.57
+    },
+    "diff": "--- discounts.py\\n+++ pricing.py\\n@@ -1,11 +1,11 @@\\n-def discount_for(price, percent):\\n+def apply_discount(price, percent):\\n     if percent < 0 or percent > 100:\\n         raise ValueError(\"invalid discount\")\\n     return round(price * (1 - percent / 100), 2)\\n \\n-def tiered_price(price, quantity):\\n+def bulk_price(price, quantity):\\n     if quantity >= 100:\\n-        return discount_for(price, 15)\\n+        return apply_discount(price, 15)\\n     if quantity >= 20:\\n-        return discount_for(price, 5)\\n+        return apply_discount(price, 5)\\n     return price",
+    "llm": {
+     "status": "completed",
+     "summary": "discounts.py appears to be a lightly restructured version of pricing.py: identifiers were renamed and control flow is preserved.",
+     "dimensions": {
+      "naming": {
+       "finding": "Most identifiers renamed consistently",
+       "evidence": "Inventory -> StockBook; sku -> code",
+       "interpretation": "Systematic rename, logic unchanged",
+       "confidence": "high"
+      },
+      "structural": {
+       "finding": "Same method layout and ordering",
+       "evidence": "Methods appear in identical order",
+       "interpretation": "Structure retained",
+       "confidence": "high"
+      },
+      "control_flow": {
+       "finding": "Equivalent branching",
+       "evidence": "Same guard clauses and loops",
+       "interpretation": "No logic change",
+       "confidence": "medium"
+      },
+      "style": {
+       "finding": "Formatting differs slightly",
+       "evidence": "Quote style and blank lines",
+       "interpretation": "Minor stylistic edits",
+       "confidence": "low"
+      }
+     },
+     "logic_preservation": "High",
+     "alternative_explanations": [
+      "Both projects follow a common tutorial",
+      "Generic CRUD patterns converge naturally"
+     ],
+     "confidence": "medium"
+    }
+   },
+   {
+    "repository": "acme-demo/stock-keeper",
+    "repository_url": "https://github.com/acme-demo/stock-keeper",
+    "target_file": "reports.py",
+    "candidate_file": "export.py",
+    "metrics": {
+     "token_sequence": 84.92,
+     "normalized_logic": 88.29,
+     "identifier_overlap": 67.74,
+     "lexical_combined": 84.03,
+     "minilm_similarity": 46.47,
+     "graphcodebert_similarity": 61.41,
+     "combined": 68.6
+    },
+    "diff": "--- export.py\\n+++ reports.py\\n@@ -3,9 +3,9 @@\\n def export_inventory(inventory, path):\\n     with open(path, \"w\", newline=\"\") as handle:\\n         writer = csv.writer(handle)\\n-        writer.writerow([\"code\", \"amount\", \"unit_cost\"])\\n-        for code, entry in sorted(inventory.entries.entries()):\\n-            writer.writerow([code, entry[\"amount\"], entry[\"unit_cost\"]])\\n+        writer.writerow([\"sku\", \"quantity\", \"price\"])\\n+        for sku, item in sorted(inventory.items.items()):\\n+            writer.writerow([sku, item[\"quantity\"], item[\"price\"]])\\n \\n def low_stock(inventory, threshold=5):\\n-    return [code for code, entry in inventory.entries.entries() if entry[\"amount\"] <= threshold]\\n+    return [sku for sku, item in inventory.items.items() if item[\"quantity\"] <= threshold]",
+    "llm": {
+     "status": "completed",
+     "summary": "export.py appears to be a lightly restructured version of reports.py: identifiers were renamed and control flow is preserved.",
+     "dimensions": {
+      "naming": {
+       "finding": "Most identifiers renamed consistently",
+       "evidence": "Inventory -> StockBook; sku -> code",
+       "interpretation": "Systematic rename, logic unchanged",
+       "confidence": "high"
+      },
+      "structural": {
+       "finding": "Same method layout and ordering",
+       "evidence": "Methods appear in identical order",
+       "interpretation": "Structure retained",
+       "confidence": "high"
+      },
+      "control_flow": {
+       "finding": "Equivalent branching",
+       "evidence": "Same guard clauses and loops",
+       "interpretation": "No logic change",
+       "confidence": "medium"
+      },
+      "style": {
+       "finding": "Formatting differs slightly",
+       "evidence": "Quote style and blank lines",
+       "interpretation": "Minor stylistic edits",
+       "confidence": "low"
+      }
+     },
+     "logic_preservation": "High",
+     "alternative_explanations": [
+      "Both projects follow a common tutorial",
+      "Generic CRUD patterns converge naturally"
+     ],
+     "confidence": "medium"
+    }
+   },
+   {
+    "repository": "northwind-labs/inventory-lite",
+    "repository_url": "https://github.com/northwind-labs/inventory-lite",
+    "target_file": "pricing.py",
+    "candidate_file": "pricing.py",
+    "metrics": {
+     "token_sequence": 100.0,
+     "normalized_logic": 100.0,
+     "identifier_overlap": 100.0,
+     "lexical_combined": 100.0,
+     "minilm_similarity": 100.0,
+     "graphcodebert_similarity": 100.0,
+     "combined": 100.0
+    },
+    "diff": "",
+    "llm": {
+     "status": "completed",
+     "summary": "pricing.py appears to be a lightly restructured version of pricing.py: identifiers were renamed and control flow is preserved.",
+     "dimensions": {
+      "naming": {
+       "finding": "Most identifiers renamed consistently",
+       "evidence": "Inventory -> StockBook; sku -> code",
+       "interpretation": "Systematic rename, logic unchanged",
+       "confidence": "high"
+      },
+      "structural": {
+       "finding": "Same method layout and ordering",
+       "evidence": "Methods appear in identical order",
+       "interpretation": "Structure retained",
+       "confidence": "high"
+      },
+      "control_flow": {
+       "finding": "Equivalent branching",
+       "evidence": "Same guard clauses and loops",
+       "interpretation": "No logic change",
+       "confidence": "medium"
+      },
+      "style": {
+       "finding": "Formatting differs slightly",
+       "evidence": "Quote style and blank lines",
+       "interpretation": "Minor stylistic edits",
+       "confidence": "low"
+      }
+     },
+     "logic_preservation": "High",
+     "alternative_explanations": [
+      "Both projects follow a common tutorial",
+      "Generic CRUD patterns converge naturally"
+     ],
+     "confidence": "medium"
+    }
+   },
+   {
+    "repository": "northwind-labs/inventory-lite",
+    "repository_url": "https://github.com/northwind-labs/inventory-lite",
+    "target_file": "utils.py",
+    "candidate_file": "utils.py",
+    "metrics": {
+     "token_sequence": 87.64,
+     "normalized_logic": 85.33,
+     "identifier_overlap": 77.78,
+     "lexical_combined": 85.01,
+     "minilm_similarity": 92.07,
+     "graphcodebert_similarity": 91.53,
+     "combined": 88.7
+    },
+    "diff": "--- utils.py\\n+++ utils.py\\n@@ -7,6 +7,3 @@\\n def chunks(seq, size):\\n     for i in range(0, len(seq), size):\\n         yield seq[i:i + size]\\n-\\n-def clamp(x, lo, hi):\\n-    return max(lo, min(hi, x))",
+    "llm": {
+     "status": "completed",
+     "summary": "utils.py appears to be a lightly restructured version of utils.py: identifiers were renamed and control flow is preserved.",
+     "dimensions": {
+      "naming": {
+       "finding": "Most identifiers renamed consistently",
+       "evidence": "Inventory -> StockBook; sku -> code",
+       "interpretation": "Systematic rename, logic unchanged",
+       "confidence": "high"
+      },
+      "structural": {
+       "finding": "Same method layout and ordering",
+       "evidence": "Methods appear in identical order",
+       "interpretation": "Structure retained",
+       "confidence": "high"
+      },
+      "control_flow": {
+       "finding": "Equivalent branching",
+       "evidence": "Same guard clauses and loops",
+       "interpretation": "No logic change",
+       "confidence": "medium"
+      },
+      "style": {
+       "finding": "Formatting differs slightly",
+       "evidence": "Quote style and blank lines",
+       "interpretation": "Minor stylistic edits",
+       "confidence": "low"
+      }
+     },
+     "logic_preservation": "High",
+     "alternative_explanations": [
+      "Both projects follow a common tutorial",
+      "Generic CRUD patterns converge naturally"
+     ],
+     "confidence": "medium"
+    }
+   },
+   {
+    "repository": "dev-sam/shop-backend",
+    "repository_url": "https://github.com/dev-sam/shop-backend",
+    "target_file": "config.py",
+    "candidate_file": "settings.py",
+    "metrics": {
+     "token_sequence": 97.73,
+     "normalized_logic": 100.0,
+     "identifier_overlap": 80.0,
+     "lexical_combined": 96.2,
+     "minilm_similarity": 96.15,
+     "graphcodebert_similarity": 93.02,
+     "combined": 95.08
+    },
+    "diff": "--- settings.py\\n+++ config.py\\n@@ -1,5 +1,5 @@\\n import os\\n \\n DEBUG = os.getenv(\"DEBUG\", \"0\") == \"1\"\\n-DATABASE_URL = os.getenv(\"DATABASE_URL\", \"sqlite:///shop.db\")\\n+DATABASE_URL = os.getenv(\"DATABASE_URL\", \"sqlite:///inventory.db\")\\n PAGE_SIZE = 50",
+    "llm": {
+     "status": "completed",
+     "summary": "settings.py appears to be a lightly restructured version of config.py: identifiers were renamed and control flow is preserved.",
+     "dimensions": {
+      "naming": {
+       "finding": "Most identifiers renamed consistently",
+       "evidence": "Inventory -> StockBook; sku -> code",
+       "interpretation": "Systematic rename, logic unchanged",
+       "confidence": "high"
+      },
+      "structural": {
+       "finding": "Same method layout and ordering",
+       "evidence": "Methods appear in identical order",
+       "interpretation": "Structure retained",
+       "confidence": "high"
+      },
+      "control_flow": {
+       "finding": "Equivalent branching",
+       "evidence": "Same guard clauses and loops",
+       "interpretation": "No logic change",
+       "confidence": "medium"
+      },
+      "style": {
+       "finding": "Formatting differs slightly",
+       "evidence": "Quote style and blank lines",
+       "interpretation": "Minor stylistic edits",
+       "confidence": "low"
+      }
+     },
+     "logic_preservation": "High",
+     "alternative_explanations": [
+      "Both projects follow a common tutorial",
+      "Generic CRUD patterns converge naturally"
+     ],
+     "confidence": "medium"
+    }
+   },
+   {
+    "repository": "dev-sam/shop-backend",
+    "repository_url": "https://github.com/dev-sam/shop-backend",
+    "target_file": "api.py",
+    "candidate_file": "routes.py",
+    "metrics": {
+     "token_sequence": 95.35,
+     "normalized_logic": 96.26,
+     "identifier_overlap": 80.0,
+     "lexical_combined": 93.5,
+     "minilm_similarity": 91.46,
+     "graphcodebert_similarity": 86.91,
+     "combined": 90.79
+    },
+    "diff": "--- routes.py\\n+++ api.py\\n@@ -2,12 +2,12 @@\\n \\n app = Flask(__name__)\\n \\n-@app.route(\"/products\", methods=[\"GET\"])\\n-def list_products():\\n-    return jsonify(list(app.config[\"INVENTORY\"].products))\\n+@app.route(\"/items\", methods=[\"GET\"])\\n+def list_items():\\n+    return jsonify(list(app.config[\"INVENTORY\"].items))\\n \\n-@app.route(\"/products\", methods=[\"POST\"])\\n-def create_product():\\n+@app.route(\"/items\", methods=[\"POST\"])\\n+def add_item():\\n     data = request.get_json()\\n-    app.config[\"INVENTORY\"].create_product(data[\"sku\"], data[\"quantity\"], data[\"price\"])\\n+    app.config[\"INVENTORY\"].add_item(data[\"sku\"], data[\"quantity\"], data[\"price\"])\\n     return jsonify({\"ok\": True}), 201",
+    "llm": {
+     "status": "completed",
+     "summary": "routes.py appears to be a lightly restructured version of api.py: identifiers were renamed and control flow is preserved.",
+     "dimensions": {
+      "naming": {
+       "finding": "Most identifiers renamed consistently",
+       "evidence": "Inventory -> StockBook; sku -> code",
+       "interpretation": "Systematic rename, logic unchanged",
+       "confidence": "high"
+      },
+      "structural": {
+       "finding": "Same method layout and ordering",
+       "evidence": "Methods appear in identical order",
+       "interpretation": "Structure retained",
+       "confidence": "high"
+      },
+      "control_flow": {
+       "finding": "Equivalent branching",
+       "evidence": "Same guard clauses and loops",
+       "interpretation": "No logic change",
+       "confidence": "medium"
+      },
+      "style": {
+       "finding": "Formatting differs slightly",
+       "evidence": "Quote style and blank lines",
+       "interpretation": "Minor stylistic edits",
+       "confidence": "low"
+      }
+     },
+     "logic_preservation": "High",
+     "alternative_explanations": [
+      "Both projects follow a common tutorial",
+      "Generic CRUD patterns converge naturally"
+     ],
+     "confidence": "medium"
+    }
+   }
+  ],
+  "warning": "LLM comparison describes visible code differences. AI authorship cannot reliably be inferred from code text."
+ },
+ "assessment": {
+  "highest_similarity": 67.46,
+  "llm_reviews_completed": 6,
+  "status": "evidence_review_required",
+  "authenticity_score": 24.3,
+  "overlap_index": 75.7,
+  "band_key": "high",
+  "band": "High overlap",
+  "components": {
+   "top1": 67.5,
+   "top3": 59.9,
+   "peak": 100.0
+  },
+  "weights": {
+   "top1": 0.5,
+   "top3": 0.2,
+   "peak": 0.3
+  },
+  "confidence": "High",
+  "confidence_reasons": [
+   "8 candidate repositories compared successfully",
+   "Embedding models used: minilm, graphcodebert",
+   "8 source file(s) analysed in the target"
+  ],
+  "score_version": 1
+ },
+ "limitations": [
+  "GitHub candidate search is not exhaustive.",
+  "History APIs are sampled to ten records; full PR patch and commit diff mining are not implemented.",
+  "Embedding scores are not calibrated plagiarism probabilities.",
+  "GraphCodeBERT uses pooled contextual token vectors; explicit graph construction is not performed at inference.",
+  "For speed, each target file is fully compared against its 3 most similar candidate files (a cheap pre-filter), and files are truncated to 3000 tokens for the sequence comparison.",
+  "No validated accuracy percentage is claimed.",
+  "AI authorship cannot be proven from code text alone."
+ ],
+ "demo": true
+}
