@@ -1,4 +1,3 @@
-::: {align="center"}
 # VERITAS
 
 ### Repository Originality & Code Provenance Analyzer
@@ -10,14 +9,10 @@ A local-first research prototype for comparing a GitHub repository
 against discoverable public repositories using lexical signals, code
 embeddings, repository metadata, and optional LLM-assisted explanations.
 
-`<br/>`{=html}
-
 **Python 3.14 · FastAPI · MiniLM · GraphCodeBERT · Ollama · Vanilla
 JavaScript**
 :::
-
 ------------------------------------------------------------------------
-
 ## Contents
 
 -   [Introduction](#introduction)
@@ -996,7 +991,5 @@ establish real-world plagiarism-detection accuracy.
 -   [FastAPI](https://fastapi.tiangolo.com/)
 
 ------------------------------------------------------------------------
-
-::: {align="center"}
 **VERITAS --- Repository evidence, not automated verdicts.**
 :::
